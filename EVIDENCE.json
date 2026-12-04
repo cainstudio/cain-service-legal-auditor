@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.product.evidence.v1",
+ "repository": "cain-service-legal-auditor",
+ "component": "legal-auditor",
+ "description": "Legal auditor: policy and clause conformance checks",
+ "recorded_at": "2026-12-04T12:18:28.031151Z",
+ "command": "python3 -m pytest -q cain-microservices/legal-auditor",
+ "exit_code": 0,
+ "python": "3.14.4",
+ "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+ "summary": "======================== 34 passed, 1 warning in 3.86s =========================",
+ "evidence_sha256": "c7d2a9f2cf38d8b92ea87cb66260b69e80ce2b4ea58d93619aa22bd6c57a7608",
+ "source_withheld": true,
+ "limits": [
+  "Test transcript, not a production assessment.",
+  "Engine source withheld under the IP rule.",
+  "No external attestation.",
+  "Constructed tests; not customer data."
+ ]
+}
